@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Don Antonio Costanera Norte — Parrilla argentina con la mejor vista de Buenos Aires. Abierto las 24 horas, todos los días. Costanera Norte, frente a Aeroparque."
+    >
+
+    <meta name="keywords" content="parrilla, costanera norte, don antonio, restaurante, buenos aires, aeroparque, comida argentina, choripan, churrasquito, hamburguesa">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Don Antonio Costanera Norte | Parrilla Argentina">
+    <meta property="og:description" content="Parrilla argentina en Costanera Norte. Abierto las 24 horas, todos los días.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://donantoniocostanera.com">
+    <meta property="og:image" content="./imagen/Don Antonio Costanera Norte Local.jpeg">
+    <meta property="og:locale" content="es_AR">
+
+    <title>Don Antonio Costanera Norte | Parrilla Argentina</title>
+
+    <link rel="icon" type="image/jpeg" href="./imagen/Don Antonio Costanera Norte Local.jpeg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('don-antonio-theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Schema.org Restaurant -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Don Antonio Costanera Norte",
+        "description": "Parrilla argentina en Costanera Norte, Buenos Aires. Abierto las 24 horas, todos los días.",
+        "servesCuisine": "Argentina",
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -34.5531379,
+            "longitude": -58.4229145
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Buenos Aires",
+            "addressRegion": "Buenos Aires",
+            "addressCountry": "AR"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday", "Tuesday", "Wednesday", "Thursday",
+                "Friday", "Saturday", "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
+        "sameAs": [
+            "https://www.instagram.com/donantoniocostanera/"
+        ],
+        "url": "https://donantoniocostanera.com",
+        "hasMap": "https://www.google.com/maps/place/Don+Antonio+Costanera+Norte/@-34.5531454,-58.4232802,18.6z"
+    }
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- ==========================================
+                    NAVEGACIÓN
+    =========================================== -->
+
+    <nav class="navbar" id="navbar">
+
+        <div class="nav-container">
+
+            <a href="#inicio" class="logo">
+
+                <div class="logo-mark">DA</div>
+
+                <div>
+                    <strong>DON ANTONIO</strong>
+                    <small>Costanera Norte</small>
+                </div>
+
+            </a>
+
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#inicio" class="nav-link active">Inicio</a>
+
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+
+                <a href="#menu" class="nav-link">Menú</a>
+
+                <a href="#galeria" class="nav-link">Galería</a>
+
+                <a href="#ubicacion" class="nav-link">Ubicación</a>
+
+                <a href="#contacto" class="nav-link">Contacto</a>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Cambiar a modo oscuro"
+                    aria-pressed="false"
+                    title="Cambiar tema"
+                >
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+
+                <button class="nav-toggle" id="btn-nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ==========================================
+                      HERO
+    =========================================== -->
+
+    <header class="hero" id="inicio">
+
+        <img
+            src="./imagen/Don Antonio Costanera Norte vista.jpeg"
+            alt="Don Antonio Costanera Norte — Parrilla argentina en Costanera Norte"
+            class="hero-image"
+            loading="eager"
+        >
+
+        <div class="hero-overlay">
+
+            <div class="hero-content">
+
+                <span class="hero-badge anim-fade-down">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2"/><path d="M12 6v6l4 2"/></svg>
+                    ABIERTO LAS 24 HORAS
+                </span>
+
+
+                <h1 class="anim-fade-up">
+                    DON
+                    <span>ANTONIO</span>
+                </h1>
+
+                <p class="hero-subtitle anim-fade-up anim-delay-1">
+                    Costanera Norte
+                </p>
+
+                <p class="hero-text anim-fade-up anim-delay-2">
+                    Gastronomía argentina con la mejor vista de Buenos Aires.
+                    Tradición, sabor y dedicación en cada plato.
+                </p>
+
+
+                <div class="hero-buttons anim-fade-up anim-delay-3">
+
+                    <a href="#menu" class="btn btn-primary">
+                        VER NUESTRO MENÚ
+                    </a>
+
+                    <a href="#ubicacion" class="btn btn-secondary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:6px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        CÓMO LLEGAR
+                    </a>
+
+                </div>
+
+
+                <div class="hero-info anim-fade-up anim-delay-4">
+
+                    <div class="hero-info-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2"/><path d="M12 6v6l4 2"/></svg>
+                        <div>
+                            <strong>24 HS</strong>
+                            <span>Todos los días</span>
+                        </div>
+                    </div>
+
+
+                    <div class="hero-info-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <div>
+                            <strong>Costanera Norte</strong>
+                            <span>Buenos Aires</span>
+                        </div>
+                    </div>
+
+
+                    <div class="hero-info-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        <div>
+                            <strong>Parrilla</strong>
+                            <span>Argentina</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==========================================
+                    SOBRE NOSOTROS
+    =========================================== -->
+
+    <section class="nosotros" id="nosotros">
+
+        <div class="container">
+
+            <div class="section-header reveal">
+
+                <span class="section-label">CONOCENOS</span>
+
+                <h2>
+                    Gastronomía argentina con
+                    <strong>identidad propia</strong>
+                </h2>
+
+            </div>
+
+
+            <div class="nosotros-grid">
+
+                <div class="nosotros-image reveal">
+                    <img
+                        src="./imagen/Don Antonio Costanera Norte Local.jpeg"
+                        alt="Local de Don Antonio Costanera Norte"
+                        loading="lazy"
+                    >
+                    <div class="nosotros-image-badge">
+                        <strong>DON ANTONIO</strong>
+                        <span>Costanera Norte</span>
+                    </div>
+                </div>
+
+
+                <div class="nosotros-text reveal">
+
+                    <p class="destacado">
+                        DON ANTONIO COSTANERA NORTE es un establecimiento
+                        gastronómico ubicado en la emblemática Costanera Norte
+                        de Buenos Aires.
+                    </p>
+
+                    <p>
+                        Un lugar para disfrutar de la auténtica parrilla argentina.
+                        Carnes preparadas con dedicación, sabores que honran
+                        la tradición y un ambiente donde cada visita se convierte
+                        en una experiencia.
+                    </p>
+
+                    <p>
+                        Con una ubicación privilegiada junto al río, Don Antonio
+                        invita a vivir la gastronomía porteña en su máxima expresión,
+                        abierto las 24 horas para que cada momento sea el momento justo.
+                    </p>
+
+
+                    <div class="features">
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            </div>
+                            <div>
+                                <strong>Parrilla</strong>
+                                <small>Tradición argentina</small>
+                            </div>
+                        </div>
+
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <strong>Costanera Norte</strong>
+                                <small>Buenos Aires</small>
+                            </div>
+                        </div>
+
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2"/><path d="M12 6v6l4 2"/></svg>
+                            </div>
+                            <div>
+                                <strong>24 horas</strong>
+                                <small>Todos los días</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+                    MENÚ DIGITAL
+    =========================================== -->
+
+    <main id="menu">
+
+        <section class="menu-section">
+
+            <div class="container">
+
+                <div class="section-header center reveal">
+
+                    <span class="section-label">NUESTRO MENÚ</span>
+
+                    <h2>
+                        Nuestra
+                        <strong>propuesta gastronómica</strong>
+                    </h2>
+
+                    <p>
+                        Parrilla argentina de verdad.
+                        Elegí tu favorito y disfrutá.
+                    </p>
+
+                </div>
+
+
+                <!-- Filtros de categoría -->
+                <div class="menu-filters reveal">
+                    <button class="menu-filter active" data-category="all">
+                        Todos
+                    </button>
+                    <button class="menu-filter" data-category="comidas">
+                        Comidas
+                    </button>
+                    <button class="menu-filter" data-category="bebidas">
+                        Bebidas
+                    </button>
+                </div>
+
+
+                <!-- Grid de productos -->
+                <div class="menu-grid" id="menu-grid">
+
+
+                    <!-- CHURRASQUITO -->
+                    <article class="menu-card reveal" data-category="comidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/churrasquito.png"
+                                alt="Churrasquito a la parrilla — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                            <span class="menu-card-tag">PARRILLA</span>
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Churrasquito</h3>
+                            <p>Churrasquito preparado a la parrilla, con todo el sabor del fuego.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CHORIPÁN -->
+                    <article class="menu-card reveal" data-category="comidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/choripan.png"
+                                alt="Choripán argentino — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                            <span class="menu-card-tag">CLÁSICO</span>
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Choripán</h3>
+                            <p>El clásico argentino. Chorizo a la parrilla servido en pan.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- HAMBURGUESA -->
+                    <article class="menu-card reveal" data-category="comidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/hamburguesa.png"
+                                alt="Hamburguesa casera — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Hamburguesa</h3>
+                            <p>Hamburguesa preparada al estilo de la casa.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- BONDIOLA -->
+                    <article class="menu-card reveal" data-category="comidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/bondiola.png"
+                                alt="Bondiola a la parrilla — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                            <span class="menu-card-tag">PARRILLA</span>
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Bondiola</h3>
+                            <p>Bondiola a la parrilla, tierna y con todo el sabor.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- BIFE DE CHORIZO -->
+                    <article class="menu-card reveal" data-category="comidas">
+
+                        <div class="menu-card-image placeholder-image">
+                            <div class="placeholder-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            </div>
+                            <span class="menu-card-tag">PREMIUM</span>
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Bife de Chorizo</h3>
+                            <p>Corte clásico de la parrilla argentina, jugoso y a punto.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PAPAS -->
+                    <article class="menu-card reveal" data-category="comidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/papas.png"
+                                alt="Papas fritas — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Papas</h3>
+                            <p>Papas fritas crocantes, el acompañamiento perfecto.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- GASEOSAS -->
+                    <article class="menu-card reveal" data-category="bebidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/gaseosas.png"
+                                alt="Gaseosas — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Gaseosas</h3>
+                            <p>Diferentes opciones para acompañar tu comida.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- AGUA -->
+                    <article class="menu-card reveal" data-category="bebidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/agua.png"
+                                alt="Agua mineral — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Agua</h3>
+                            <p>Agua mineral.</p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- AGUA SABORIZADA -->
+                    <article class="menu-card reveal" data-category="bebidas">
+
+                        <div class="menu-card-image">
+                            <img
+                                src="./imagen/aguassaborizadas.png"
+                                alt="Agua saborizada — Don Antonio Costanera Norte"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="menu-card-body">
+                            <h3>Agua Saborizada</h3>
+                            <p>Diferentes sabores disponibles.</p>
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==========================================
+                    GALERÍA
+    =========================================== -->
+
+    <section class="galeria" id="galeria">
+
+        <div class="container">
+
+            <div class="section-header center reveal">
+
+                <span class="section-label">GALERÍA</span>
+
+                <h2>
+                    Nuestra
+                    <strong>experiencia</strong>
+                </h2>
+
+                <p>
+                    Conocé Don Antonio Costanera Norte
+                </p>
+
+            </div>
+
+
+            <div class="galeria-grid">
+
+                <div class="galeria-item reveal" data-index="0">
+                    <img
+                        src="./imagen/Don Antonio Costanera Norte Local.jpeg"
+                        alt="Local de Don Antonio Costanera Norte"
+                        loading="lazy"
+                    >
+                    <div class="galeria-overlay">
+                        <span>Nuestro local</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item reveal" data-index="1">
+                    <img
+                        src="./imagen/Don Antonio Costanera Norte vista.jpeg"
+                        alt="Vista de Don Antonio Costanera Norte"
+                        loading="lazy"
+                    >
+                    <div class="galeria-overlay">
+                        <span>Costanera Norte</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item reveal" data-index="2">
+                    <img
+                        src="./imagen/churrasquito.png"
+                        alt="Churrasquito a la parrilla"
+                        loading="lazy"
+                    >
+                    <div class="galeria-overlay">
+                        <span>Churrasquito</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item reveal" data-index="3">
+                    <img
+                        src="./imagen/choripan.png"
+                        alt="Choripán clásico"
+                        loading="lazy"
+                    >
+                    <div class="galeria-overlay">
+                        <span>Choripán</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item reveal" data-index="4">
+                    <img
+                        src="./imagen/bondiola.png"
+                        alt="Bondiola a la parrilla"
+                        loading="lazy"
+                    >
+                    <div class="galeria-overlay">
+                        <span>Bondiola</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item reveal" data-index="5">
+                    <img
+                        src="./imagen/hamburguesa.png"
+                        alt="Hamburguesa casera"
+                        loading="lazy"
+                    >
+                    <div class="galeria-overlay">
+                        <span>Hamburguesa</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imagen">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar visor">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Imagen anterior">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <img class="lightbox-image" id="lightbox-image" src="" alt="">
+        <button class="lightbox-next" id="lightbox-next" aria-label="Imagen siguiente">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="lightbox-counter" id="lightbox-counter"></div>
+    </div>
+
+
+
+    <!-- ==========================================
+                     HORARIOS
+    =========================================== -->
+
+    <section class="horarios">
+
+        <div class="container">
+
+            <div class="horario-content reveal">
+
+                <div class="horario-icon-wrap">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+
+                <div>
+
+                    <span class="horario-label">
+                        ATENCIÓN PERMANENTE
+                    </span>
+
+                    <h2>
+                        Abierto las 24 horas
+                    </h2>
+
+                    <p>
+                        Todos los días de la semana — Sin excepción.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+                     UBICACIÓN
+    =========================================== -->
+
+    <section class="ubicacion" id="ubicacion">
+
+        <div class="container">
+
+            <div class="section-header center reveal">
+
+                <span class="section-label">ENCONTRANOS</span>
+
+                <h2>
+                    Nuestra
+                    <strong>ubicación</strong>
+                </h2>
+
+                <p>
+                    Costanera Norte · Buenos Aires
+                </p>
+
+            </div>
+
+
+            <div class="map-wrapper reveal">
+
+                <iframe
+                    src="https://www.google.com/maps?q=-34.5531379,-58.4229145&z=17&output=embed"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación de Don Antonio Costanera Norte en Google Maps"
+                ></iframe>
+
+            </div>
+
+
+            <div class="location-info reveal">
+
+                <div class="location-detail">
+
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+
+                    <div>
+                        <strong>
+                            Don Antonio Costanera Norte
+                        </strong>
+                        <small>
+                            Costanera Norte, Buenos Aires
+                        </small>
+                    </div>
+
+                </div>
+
+
+                <div class="location-buttons">
+
+                    <a
+                        href="https://www.google.com/maps/place/Don+Antonio+Costanera+Norte/@-34.5531454,-58.4232802,18.6z/data=!4m6!3m5!1s0x95bcb5a3245ac607:0xc185b3e2b21c8155!8m2!3d-34.5531379!4d-58.4229145!16s%2Fg%2F11_1w09vkh"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        CÓMO LLEGAR
+                    </a>
+
+                    <a
+                        href="https://www.google.com/maps/place/Don+Antonio+Costanera+Norte/@-34.5531454,-58.4232802,18.6z/data=!4m6!3m5!1s0x95bcb5a3245ac607:0xc185b3e2b21c8155!8m2!3d-34.5531379!4d-58.4229145!16s%2Fg%2F11_1w09vkh"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-outline"
+                    >
+                        ABRIR EN GOOGLE MAPS
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+                     CONTACTO
+    =========================================== -->
+
+    <section class="contacto" id="contacto">
+
+        <div class="container">
+
+            <div class="section-header center reveal">
+
+                <span class="section-label">CONTACTO</span>
+
+                <h2>
+                    Seguinos en
+                    <strong>redes</strong>
+                </h2>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+                <a
+                    href="https://www.instagram.com/donantoniocostanera/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-card reveal"
+                >
+
+                    <div class="contact-card-icon instagram-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </div>
+
+                    <div class="contact-card-info">
+                        <strong>Instagram</strong>
+                        <small>@donantoniocostanera</small>
+                    </div>
+
+                    <span class="contact-card-action">
+                        SEGUINOS
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </span>
+
+                </a>
+
+
+                <!-- Espacio para WhatsApp (pendiente de número) -->
+                <!--
+                <a
+                    href="https://wa.me/NUMERO"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-card reveal"
+                >
+                    <div class="contact-card-icon whatsapp-icon">
+                        <svg>...</svg>
+                    </div>
+                    <div class="contact-card-info">
+                        <strong>WhatsApp</strong>
+                        <small>Escribinos</small>
+                    </div>
+                    <span class="contact-card-action">
+                        CHATEAR
+                    </span>
+                </a>
+                -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+                       FOOTER
+    =========================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <div class="footer-logo">
+                        <div class="logo-mark small">DA</div>
+                        <div>
+                            <h3>DON ANTONIO</h3>
+                            <p>Costanera Norte</p>
+                        </div>
+                    </div>
+
+                    <p class="footer-desc">
+                        Parrilla argentina · Abierto las 24 horas
+                    </p>
+
+                </div>
+
+
+                <div class="footer-nav">
+
+                    <h4>Navegación</h4>
+
+                    <div class="footer-links">
+                        <a href="#inicio">Inicio</a>
+                        <a href="#nosotros">Nosotros</a>
+                        <a href="#menu">Menú</a>
+                        <a href="#galeria">Galería</a>
+                        <a href="#ubicacion">Ubicación</a>
+                        <a href="#contacto">Contacto</a>
+                    </div>
+
+                </div>
+
+
+                <div class="footer-info">
+
+                    <h4>Información</h4>
+
+                    <div class="footer-info-items">
+
+                        <div class="footer-info-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Costanera Norte, Buenos Aires</span>
+                        </div>
+
+                        <div class="footer-info-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2"/><path d="M12 6v6l4 2"/></svg>
+                            <span>Abierto las 24 horas</span>
+                        </div>
+
+                        <a href="https://www.instagram.com/donantoniocostanera/" target="_blank" rel="noopener noreferrer" class="footer-info-item footer-social-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            <span>@donantoniocostanera</span>
+                        </a>
+
+                        <a href="https://www.google.com/maps/place/Don+Antonio+Costanera+Norte/@-34.5531454,-58.4232802,18.6z" target="_blank" rel="noopener noreferrer" class="footer-info-item footer-social-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Ver en Google Maps</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 Don Antonio Costanera Norte
+                </p>
+
+                <p>
+                    Todos los derechos reservados.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ==========================================
+                 BOTÓN VOLVER ARRIBA
+    =========================================== -->
+
+    <button class="scroll-top" id="scroll-top" aria-label="Volver al inicio">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
